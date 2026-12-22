@@ -14,6 +14,7 @@ loads the GNOME Terminal colour profile.
 - [Using this as a starting point for your own setup](#using-this-as-a-starting-point-for-your-own-setup)
 - [Troubleshooting](#troubleshooting)
 - [Uninstalling](#uninstalling)
+- [License](#license)
 
 ## What you get
 
@@ -225,6 +226,7 @@ chezmoi uses file name prefixes to decide where and how each file is written: `d
 ├── .chezmoi.toml.tmpl                     chezmoi config: asks for git name/email, sets umask
 ├── .chezmoiexternal.toml                  Oh My Zsh, zsh plugins and the Nerd Font, fetched from upstream
 ├── .chezmoiignore                         files in this repo that are NOT copied to $HOME
+├── LICENSE                                MIT license (ignored by chezmoi)
 ├── README.md                              this file (ignored by chezmoi)
 ├── dot_zshrc                              -> ~/.zshrc
 ├── dot_gitconfig.tmpl                     -> ~/.gitconfig (name/email filled in per machine)
@@ -306,3 +308,8 @@ chezmoi purge          # removes chezmoi's config, state and the source copy of 
 
 This leaves your dotfiles, Oh My Zsh, the font and the installed packages in place. Delete
 them by hand if you no longer want them, and run `chsh -s /bin/bash` to switch back to bash.
+
+## License
+
+[MIT](LICENSE). Oh My Zsh, the zsh plugins, the Nerd Font and the installed tools are not part of
+this repository: they are downloaded from their own projects and keep their own licenses.
