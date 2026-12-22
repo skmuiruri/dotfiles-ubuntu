@@ -1,0 +1,11 @@
+#!/bin/bash
+# Load the GNOME Terminal profiles (colours, font, default profile).
+# Re-runs whenever gnome-terminal/profiles.dconf changes.
+# hash: {{ include "gnome-terminal/profiles.dconf" | sha256sum }}
+if command -v dconf >/dev/null && [ -n "${DBUS_SESSION_BUS_ADDRESS:-}${DISPLAY:-}${WAYLAND_DISPLAY:-}" ]; then
+  dconf load /org/gnome/terminal/ <<'DCONF'
+{{ include "gnome-terminal/profiles.dconf" }}
+DCONF
+else
+  echo "chezmoi: no desktop session, skipping GNOME Terminal profile" >&2
+fi

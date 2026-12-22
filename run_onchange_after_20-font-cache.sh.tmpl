@@ -1,0 +1,4 @@
+#!/bin/bash
+# Rebuild the font cache when the Nerd Font changes.
+# fonts: {{ output "sh" "-c" "ls ~/.local/share/fonts/JetBrainsMonoNerd 2>/dev/null | sha256sum" | trim }}
+command -v fc-cache >/dev/null && fc-cache -f "$HOME/.local/share/fonts" >/dev/null || true

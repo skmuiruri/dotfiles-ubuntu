@@ -1,0 +1,18 @@
+[legacy/profiles:]
+default='23087ea4-33d0-4668-90e2-87f5904fb734'
+list=['b1dcc9dd-5262-4d8d-a863-c897e6d979b9', '23087ea4-33d0-4668-90e2-87f5904fb734']
+
+[legacy/profiles:/:23087ea4-33d0-4668-90e2-87f5904fb734]
+background-color='#282C34'
+bold-is-bright=false
+font='Monospace 12'
+foreground-color='#FFFFFF'
+palette=['#1D1F21', '#CC6666', '#B5BD68', '#F0C674', '#81A2BE', '#B294BB', '#8ABEB7', '#C5C8C6', '#666666', '#D54E53', '#B9CA4A', '#E7C547', '#7AA6DA', '#C397D8', '#70C0B1', '#EAEAEA']
+use-system-font=true
+use-theme-colors=false
+use-transparent-background=false
+visible-name='Ghostty'
+
+[legacy/profiles:/:b1dcc9dd-5262-4d8d-a863-c897e6d979b9]
+font='Monospace 12'
+use-system-font=true

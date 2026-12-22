@@ -1,0 +1,9 @@
+{{- /* Asked once per machine by `chezmoi init`; answers are stored in ~/.config/chezmoi/chezmoi.toml. */ -}}
+{{- $name := promptStringOnce . "name" "Git user name" -}}
+{{- $email := promptStringOnce . "email" "Git email address" -}}
+# Create files 644 / dirs 755 regardless of the login umask.
+umask = 0o022
+
+[data]
+    name = {{ $name | quote }}
+    email = {{ $email | quote }}
